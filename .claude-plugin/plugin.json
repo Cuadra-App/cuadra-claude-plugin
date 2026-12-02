@@ -1,8 +1,8 @@
 {
   "name": "cuadra",
   "displayName": "Cuadra",
-  "version": "1.0.3",
-  "description": "Pregúntale por tu negocio en Cuadra con tus palabras: ventas, caja, inventario, clientes y citas. Solo consulta y ve lo mismo que tu rol en Cuadra. Incluye guías para el resumen del día, el reporte semanal, qué pedir al proveedor y qué clientes recuperar.",
+  "version": "1.1.0",
+  "description": "Pregúntale por tu negocio en Cuadra con tus palabras y pídele los cambios del día: precios, existencias, clientes, citas y gastos. Ventas, facturas y mensajes a clientes solo los prepara para que alguien toque «Aprobar» en Cuadra. Nunca cobra ni mueve dinero, y hace solo lo que tu rol permite.",
   "author": {
     "name": "Cuadra S.A.",
     "email": "hola@cuadra.gt",
