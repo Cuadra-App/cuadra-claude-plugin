@@ -10,7 +10,7 @@ Cuadra es el sistema de ventas, citas y facturación electrónica con el que tie
 - **Seis guías** en español:
   - **Empieza aquí** — qué puede hacer y qué no, y cómo tu rol pone el límite.
   - **Cómo voy hoy** — ventas de hoy contra el mismo día de la semana pasada, la caja y lo que se acaba.
-  - **Reporte semanal** — ventas, lo más y lo menos vendido, vendedores, anulaciones y descuentos; márgenes solo con permiso de costos.
+  - **Reporte semanal** — ventas, lo más y lo menos vendido, totales del equipo, anulaciones y descuentos; márgenes solo con permiso de costos.
   - **Qué pedir** — lo que está bajo su mínimo, lo que no se vende y, si lo pides, la orden de compra en borrador.
   - **Clientes por recuperar** — quién dejó de venir y quién faltó a su cita.
   - **Preparar venta** — deja una venta lista para que alguien la apruebe en Cuadra.
